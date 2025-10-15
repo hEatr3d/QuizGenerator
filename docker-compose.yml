@@ -1,0 +1,12 @@
+services:
+  web:
+    build: .
+    command: src/core/__main__.py
+    volumes:
+      - .:/PythonProject3
+    ports:
+      - "5000:5000"
+
+networks:
+  default:
+    driver: bridge
